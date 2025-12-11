@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet"/>
+    <title>Internship practice</title>
+    <style>
+        body{
+            height:200vh;
+        }
+        #ptag{
+           padding:20px;
+           top:10px;
+           border:1px solid black;
+           position:sticky;
+        }
+        span{
+            text-decoration:underline;
+            color:black;
+            font-size:20px;
+        }
+            .box {
+                margin-bottom: 20px;/*         space outside */
+                 padding: 15px;      
+                border: 2px solid #ccc;
+                background-color: #f9f9f9;
+                }
+        
+
+        /* ---sticky means relative + fixed like hybrid 
+        ---br --break
+        ---hr--underline
+        ---inline,internal,external css--
+        ---div,span tags--
+        ---border-box: added inside the box it does not change the dimensions and content-box: adding outside and changes the dimensions
+        */
+    </style>
+</head>
+<body>
+  <h1 id="ptag" style="color:red">welcome to coding tutor</h1>
+  <h2>Lets explore the concepts</h2>
+  <h4>1.Html tags  2.styling for webpage ways</h4>
+  <p>Hypertext Markup Language is the <span>standard markup language</span> for documents designed to be displayed in a web browser. It defines the content and structure of web content. It is often assisted by technologies such as Cascading Style Sheets and scripting languages such as JavaScript.</p>
+    <!--  list tags -->
+    <h1>Menu</h1>
+    <ul style="list-style-type:square">
+        <li>curry
+            <ul style="list-style-type:disc">
+            <li>panner</li>
+            <li>chicken</li>
+            <li>butternan</li>
+            </ul>
+        </li>
+        <li>starters
+            <ol>
+                <li>veg manchuria</li>
+                <li>lolipop</li>
+            </ol>
+        </li>
+    </ul>
+    <!-- image tag & figure tag -->
+     <figure>
+        <img src="https://incubator.ucf.edu/wp-content/uploads/2023/07/artificial-intelligence-new-technology-science-futuristic-abstract-human-brain-ai-technology-cpu-central-processor-unit-chipset-big-data-machine-learning-cyber-mind-domination-generative-ai-scaled-1.jpg" alt="artificial intelligance" width="600px" height="400px">
+       <figcaption> Artificial intelligance<figcaption>
+    </figure>
+    <a href="https://teams.microsoft.com/v2/" alt="image" target="_blank">visit site</a>
+    <dl>
+        <dt>SQL</dt>
+        <dd>structured query language</dd>
+        <dt>HTML</dt>
+        <dd>Hyper text markup language</dd>
+
+    </dl>
+
+    <div class="box">box model</div>  
+    <div class="box">box model</div>    
+    <script src="index.js"></script>
+</body>
+</html>
